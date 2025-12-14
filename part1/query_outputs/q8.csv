@@ -1,0 +1,125 @@
+category_name,store_name,year,total_rev
+Children Bicycles,Baldwin Bikes,2016,62183.92
+Children Bicycles,Baldwin Bikes,2017,103412.19
+Children Bicycles,Baldwin Bikes,2018,37054.88
+Children Bicycles,Baldwin Bikes,,202650.99
+Children Bicycles,Rowlett Bikes,2016,8321.36
+Children Bicycles,Rowlett Bikes,2017,14777.38
+Children Bicycles,Rowlett Bikes,2018,5035.79
+Children Bicycles,Rowlett Bikes,,28134.53
+Children Bicycles,Santa Cruz Bikes,2016,17175.22
+Children Bicycles,Santa Cruz Bikes,2017,28715.24
+Children Bicycles,Santa Cruz Bikes,2018,15511.93
+Children Bicycles,Santa Cruz Bikes,,61402.39
+Children Bicycles,,2016,87680.5
+Children Bicycles,,2017,146904.81
+Children Bicycles,,2018,57602.6
+Children Bicycles,,,292187.91
+Comfort Bicycles,Baldwin Bikes,2016,110843.24
+Comfort Bicycles,Baldwin Bikes,2017,114690.03
+Comfort Bicycles,Baldwin Bikes,2018,38295.99
+Comfort Bicycles,Baldwin Bikes,,263829.26
+Comfort Bicycles,Rowlett Bikes,2016,12470.25
+Comfort Bicycles,Rowlett Bikes,2017,20684.4
+Comfort Bicycles,Rowlett Bikes,2018,10644.35
+Comfort Bicycles,Rowlett Bikes,,43799.0
+Comfort Bicycles,Santa Cruz Bikes,2016,31173.38
+Comfort Bicycles,Santa Cruz Bikes,2017,30439.76
+Comfort Bicycles,Santa Cruz Bikes,2018,24777.87
+Comfort Bicycles,Santa Cruz Bikes,,86391.01
+Comfort Bicycles,,2016,154486.87
+Comfort Bicycles,,2017,165814.19
+Comfort Bicycles,,2018,73718.21
+Comfort Bicycles,,,394019.27
+Cruisers Bicycles,Baldwin Bikes,2016,256530.28
+Cruisers Bicycles,Baldwin Bikes,2017,273283.56
+Cruisers Bicycles,Baldwin Bikes,2018,151980.76
+Cruisers Bicycles,Baldwin Bikes,,681794.6
+Cruisers Bicycles,Rowlett Bikes,2016,40894.78
+Cruisers Bicycles,Rowlett Bikes,2017,43431.15
+Cruisers Bicycles,Rowlett Bikes,2018,21790.85
+Cruisers Bicycles,Rowlett Bikes,,106116.78
+Cruisers Bicycles,Santa Cruz Bikes,2016,83705.65
+Cruisers Bicycles,Santa Cruz Bikes,2017,63842.85
+Cruisers Bicycles,Santa Cruz Bikes,2018,59570.98
+Cruisers Bicycles,Santa Cruz Bikes,,207119.48
+Cruisers Bicycles,,2016,381130.71
+Cruisers Bicycles,,2017,380557.56
+Cruisers Bicycles,,2018,233342.59
+Cruisers Bicycles,,,995030.86
+Cyclocross Bicycles,Baldwin Bikes,2016,224144.53
+Cyclocross Bicycles,Baldwin Bikes,2017,221333.72
+Cyclocross Bicycles,Baldwin Bikes,2018,42296.12
+Cyclocross Bicycles,Baldwin Bikes,,487774.37
+Cyclocross Bicycles,Rowlett Bikes,2016,25090.64
+Cyclocross Bicycles,Rowlett Bikes,2017,28756.5
+Cyclocross Bicycles,Rowlett Bikes,2018,7089.18
+Cyclocross Bicycles,Rowlett Bikes,,60936.32
+Cyclocross Bicycles,Santa Cruz Bikes,2016,85392.34
+Cyclocross Bicycles,Santa Cruz Bikes,2017,44744.64
+Cyclocross Bicycles,Santa Cruz Bikes,2018,32163.9
+Cyclocross Bicycles,Santa Cruz Bikes,,162300.88
+Cyclocross Bicycles,,2016,334627.51
+Cyclocross Bicycles,,2017,294834.86
+Cyclocross Bicycles,,2018,81549.2
+Cyclocross Bicycles,,,711011.57
+Electric Bikes,Baldwin Bikes,2016,165329.39
+Electric Bikes,Baldwin Bikes,2017,248038.81
+Electric Bikes,Baldwin Bikes,2018,189461.38
+Electric Bikes,Baldwin Bikes,,602829.58
+Electric Bikes,Rowlett Bikes,2016,32489.88
+Electric Bikes,Rowlett Bikes,2017,11686.75
+Electric Bikes,Rowlett Bikes,2018,50667.84
+Electric Bikes,Rowlett Bikes,,94844.47
+Electric Bikes,Santa Cruz Bikes,2016,82349.69
+Electric Bikes,Santa Cruz Bikes,2017,32349.46
+Electric Bikes,Santa Cruz Bikes,2018,104311.25
+Electric Bikes,Santa Cruz Bikes,,219010.4
+Electric Bikes,,2016,280168.96
+Electric Bikes,,2017,292075.02
+Electric Bikes,,2018,344440.47
+Electric Bikes,,,916684.45
+Mountain Bikes,Baldwin Bikes,2016,771565.88
+Mountain Bikes,Baldwin Bikes,2017,794910.08
+Mountain Bikes,Baldwin Bikes,2018,269915.04
+Mountain Bikes,Baldwin Bikes,,1836391.0
+Mountain Bikes,Rowlett Bikes,2016,152019.0
+Mountain Bikes,Rowlett Bikes,2017,125269.85
+Mountain Bikes,Rowlett Bikes,2018,39150.62
+Mountain Bikes,Rowlett Bikes,,316439.47
+Mountain Bikes,Santa Cruz Bikes,2016,265696.74
+Mountain Bikes,Santa Cruz Bikes,2017,200760.94
+Mountain Bikes,Santa Cruz Bikes,2018,95789.57
+Mountain Bikes,Santa Cruz Bikes,,562247.25
+Mountain Bikes,,2016,1189281.62
+Mountain Bikes,,2017,1120940.87
+Mountain Bikes,,2018,404855.23
+Mountain Bikes,,,2715077.72
+Road Bikes,Baldwin Bikes,2017,724017.8
+Road Bikes,Baldwin Bikes,2018,416459.04
+Road Bikes,Baldwin Bikes,,1140476.84
+Road Bikes,Rowlett Bikes,2017,160005.21
+Road Bikes,Rowlett Bikes,2018,57265.73
+Road Bikes,Rowlett Bikes,,217270.94
+Road Bikes,Santa Cruz Bikes,2017,162054.74
+Road Bikes,Santa Cruz Bikes,2018,145295.41
+Road Bikes,Santa Cruz Bikes,,307350.15
+Road Bikes,,2017,1046077.75
+Road Bikes,,2018,619020.18
+Road Bikes,,,1665097.93
+,Baldwin Bikes,2016,1590597.24
+,Baldwin Bikes,2017,2479686.19
+,Baldwin Bikes,2018,1145463.21
+,Baldwin Bikes,,5215746.64
+,Rowlett Bikes,2016,271285.91
+,Rowlett Bikes,2017,404611.24
+,Rowlett Bikes,2018,191644.36
+,Rowlett Bikes,,867541.51
+,Santa Cruz Bikes,2016,565493.02
+,Santa Cruz Bikes,2017,562907.63
+,Santa Cruz Bikes,2018,477420.91
+,Santa Cruz Bikes,,1605821.56
+,,2016,2427376.17
+,,2017,3447205.06
+,,2018,1814528.48
+,,,7689109.71
